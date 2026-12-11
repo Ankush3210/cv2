@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">ReelFlow Studio</string>
+    <string name="folders_title">Video folders</string>
+    <string name="empty_videos">No videos found on this device.</string>
+    <string name="permission_title">Allow video access</string>
+    <string name="permission_message">ReelFlow needs media access to show videos stored on your device.</string>
+    <string name="settings">Settings</string>
+    <string name="recent">Recently played</string>
+    <string name="all_videos">All videos</string>
+    <string name="no_folder_videos">No videos in this folder.</string>
+    <string name="audio_tracks">Audio tracks</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="subtitle_off">Turn subtitles off</string>
+    <string name="choose_subtitle">Choose subtitle file</string>
+    <string name="playback_speed">Playback speed</string>
+    <string name="theme">Appearance</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="done">Done</string>
+    <string name="no_audio_tracks">No selectable audio tracks found.</string>
+    <string name="seek_forward">+10 sec</string>
+    <string name="seek_back">-10 sec</string>
+    <string name="brightness">Brightness</string>
+    <string name="volume">Volume</string>
+    <string name="unknown_folder">Unknown folder</string>
+    <string name="video">Video</string>
+    <string name="video_count">%1$d videos</string>
+    <string name="audio">Audio</string>
+    <string name="audio_track_label">%1$s · %2$d</string>
+    <string name="auto">Auto</string>
+    <string name="next">Next</string>
+    <string name="end_of_folder">End of folder</string>
+    <string name="speed_one">1×</string>
+</resources>
